@@ -1,0 +1,15 @@
+{
+  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.5.1/asset.schema.json",
+  "schema": 1,
+  "name": "hair",
+  "title": "Hair",
+  "description": "Human hair for Blender and Cycles, for eyebrows, eyelashes and heads.",
+  "version": "1.0.0",
+  "type": "material",
+  "license": "CC0-1.0",
+  "repository": "https://github.com/StoryUniverseStudio/hair",
+  "tags": ["character", "eyebrow", "eyelash", "hair", "human"],
+  "thumbnail": "images/thumbnail.jpg",
+  "blender": {"tested": "5.3"},
+  "interface": {"offers": [{"name": "Hair", "kind": "material", "file": "Hair.blend", "attributes": ["Grey hair", "Hair redness", "Hair tone"]}]}
+}
